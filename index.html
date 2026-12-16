@@ -3,7 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Digital Dravida</title>
+  <title>Digital Dravida — Soul of the South | Hyperlocal Media &amp; Ad Agency, Kuppam</title>
+  <meta name="description" content="Digital Dravida is a hyperlocal digital media, creative advertising and community platform from Kuppam, serving Andhra Pradesh, Karnataka and Tamil Nadu. Reels, social media, podcasts and jobs. Call or WhatsApp 94920 29966." />
+  <meta name="theme-color" content="#0D1117" />
+  <link rel="canonical" href="https://digitaldravida.com/" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/image-1.png" />
+  <link rel="apple-touch-icon" href="assets/image-1.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Digital Dravida" />
+  <meta property="og:title" content="Digital Dravida — Soul of the South" />
+  <meta property="og:description" content="Hyperlocal media, reels, social media branding and ad campaigns from Kuppam. Call or WhatsApp 94920 29966." />
+  <meta property="og:url" content="https://digitaldravida.com/" />
+  <meta property="og:image" content="https://digitaldravida.com/assets/image-1.png" />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"LocalBusiness","name":"Digital Dravida","url":"https://digitaldravida.com/","telephone":"+91-94920-29966","image":"https://digitaldravida.com/assets/image-1.png","founder":{"@type":"Person","name":"Mohith Tata"},"address":{"@type":"PostalAddress","addressLocality":"Kuppam","addressRegion":"Andhra Pradesh","addressCountry":"IN"},"areaServed":["Andhra Pradesh","Karnataka","Tamil Nadu"],"sameAs":["https://www.youtube.com/@DigitalDravida","https://www.instagram.com/digitaldravida","https://www.facebook.com/vibrantdravida","https://x.com/DigitalDravida"]}
+  </script>
   <link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -358,6 +373,62 @@
       transform: translateY(-3px);
     }
 
+    /* ── SECTION CARDS (Founder / Contact) ───────────── */
+    .block-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 26px;
+      margin-top: 28px;
+    }
+    .block-title {
+      font-family: 'Yatra One', cursive;
+      font-size: clamp(1.2rem, 3vw, 1.5rem);
+      color: var(--text-main);
+      margin-bottom: 18px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .founder-wrap { display: grid; grid-template-columns: 170px 1fr; gap: 22px; align-items: start; }
+    .founder-photo {
+      width: 170px; height: 200px; object-fit: cover; object-position: center 30%;
+      border-radius: 12px; border: 2px solid var(--teal);
+      box-shadow: 0 0 0 4px rgba(45,212,191,0.1);
+      display: block;
+    }
+    .founder-name { font-family: 'Yatra One', cursive; font-size: 1.4rem; color: var(--teal); line-height: 1.2; }
+    .founder-role { font-size: 0.75rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--cyan); margin: 4px 0 12px; }
+
+    .contact-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 22px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 11px 20px; border-radius: 999px; font-size: 0.92rem; font-weight: 500;
+      text-decoration: none; border: 1px solid var(--border-hover); color: var(--text-main);
+      background: var(--bg-soft); transition: border-color .2s, transform .2s; cursor: pointer;
+      font-family: 'Poppins', sans-serif;
+    }
+    .btn:hover { border-color: var(--teal); transform: translateY(-2px); }
+    .btn-wa { background: #25D366; color: #0b2e17; border-color: #25D366; }
+    .contact-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .contact-form .full { grid-column: span 2; }
+    .contact-form label { display: block; font-size: 0.75rem; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 5px; }
+    .contact-form input, .contact-form select, .contact-form textarea {
+      width: 100%; background: var(--bg-soft); border: 1px solid var(--border); color: var(--text-main);
+      padding: 11px 13px; border-radius: 8px; font-family: 'Poppins', sans-serif; font-size: 0.9rem; outline: none;
+    }
+    .contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { border-color: var(--teal); }
+    .contact-form textarea { min-height: 90px; resize: vertical; }
+    .contact-form button { width: 100%; justify-content: center; padding: 13px; font-size: 0.95rem; }
+    .form-note { font-size: 0.78rem; color: var(--text-muted); text-align: center; margin-top: 6px; }
+
+    .wa-float {
+      position: fixed; right: 18px; bottom: 18px; z-index: 200;
+      width: 54px; height: 54px; border-radius: 50%;
+      background: #25D366; display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.45); transition: transform .2s;
+    }
+    .wa-float:hover { transform: scale(1.06); }
+    .wa-float ion-icon { font-size: 30px; color: #fff; }
+
     /* ── RESPONSIVE ──────────────────────────────────── */
     @media (max-width: 600px) {
       .site-header { padding: 16px 16px; }
@@ -366,6 +437,11 @@
       .feature-grid { grid-template-columns: 1fr 1fr; }
       .why-grid { grid-template-columns: 1fr; }
       .main-content { padding: 28px 14px 56px; }
+      .founder-wrap { grid-template-columns: 1fr; }
+      .founder-photo { width: 100%; max-width: 240px; height: 260px; }
+      .contact-form { grid-template-columns: 1fr; }
+      .contact-form .full { grid-column: span 1; }
+      .block-card { padding: 22px 16px; }
     }
   </style>
 </head>
@@ -524,7 +600,74 @@
         </div>
       </div>
 
+      <!-- 6. Meet the Founder -->
+      <div class="accordion-item" id="founder">
+        <button class="accordion-header" onclick="toggleAccordion(this)" aria-expanded="false">
+          <span class="acc-icon">👤</span>
+          <span class="acc-title">Meet the Founder</span>
+          <span class="acc-chevron">
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none">
+              <path d="M2 5l5 5 5-5" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </button>
+        <div class="accordion-body">
+          <div class="founder-wrap">
+            <img src="assets/Mohith%20Tata.png" alt="Mohith Tata, Founder of Digital Dravida" class="founder-photo" loading="lazy" onerror="this.style.display='none'" />
+            <div>
+              <div class="founder-name">Mohith Tata</div>
+              <div class="founder-role">Founder · Digital Dravida</div>
+              <p><strong>Mohith Tata</strong> is the founder of Digital Dravida, a hyperlocal digital media initiative that promotes local stories, culture, talent and opportunities across Kuppam and the <strong>Andhra Pradesh–Karnataka–Tamil Nadu</strong> tri-state region.</p>
+              <p>He was among the first to introduce social media initiatives in Kuppam in early 2012, and today works as an independent digital journalist, documenting regional stories, people, development and social initiatives.</p>
+            </div>
+          </div>
+          <div class="section-divider"><span>Profile</span></div>
+          <div class="feature-grid">
+            <div class="feature-tag">Lead IT Engineer, Innoterra</div>
+            <div class="feature-tag">10+ Years Experience</div>
+            <div class="feature-tag">Social Media in Kuppam since 2012</div>
+            <div class="feature-tag">Independent Digital Journalist</div>
+            <div class="feature-tag">Podcaster &amp; Host</div>
+            <div class="feature-tag">AI Generalist</div>
+          </div>
+          <div class="highlight-box">
+            🎙️ Mohith hosts <strong>"Talk with Tata"</strong>, a video podcast featuring conversations with inspiring personalities from diverse fields, and is passionate about digital innovation, storytelling and social initiatives.
+          </div>
+        </div>
+      </div>
+
     </div>
+
+    <!-- CONTACT -->
+    <section class="block-card" id="contact">
+      <h2 class="block-title">📞 Work With Us</h2>
+      <p style="margin-bottom:16px;">Business, institution, creator or public figure — tell us what you need and we'll get back to you.</p>
+      <div class="contact-actions">
+        <a class="btn" href="tel:+919492029966"><ion-icon name="call"></ion-icon> +91 94920 29966</a>
+        <a class="btn btn-wa" href="https://wa.me/919492029966?text=Hi%20Digital%20Dravida%2C%20I%27d%20like%20to%20know%20about%20your%20services." target="_blank" rel="noopener"><ion-icon name="logo-whatsapp"></ion-icon> WhatsApp Us</a>
+        <span class="btn" style="cursor:default;"><ion-icon name="location"></ion-icon> Kuppam, Andhra Pradesh</span>
+      </div>
+      <form class="contact-form" id="enquiry-form">
+        <div><label>Your Name</label><input name="name" required placeholder="Ravi Kumar" /></div>
+        <div><label>Phone Number</label><input name="phone" type="tel" required placeholder="+91 98765 43210" /></div>
+        <div class="full"><label>Service Needed</label>
+          <select name="service">
+            <option value="">Select a service...</option>
+            <option>Reels &amp; Promo Videos</option>
+            <option>Social Media Management</option>
+            <option>Digital Branding &amp; Ad Campaigns</option>
+            <option>Podcast / Interview Feature</option>
+            <option>Jobs &amp; Hiring Support</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="full"><label>Tell Us About Your Goal</label><textarea name="goal" placeholder="I want to promote my business in Kuppam..."></textarea></div>
+        <div class="full">
+          <button type="submit" class="btn btn-wa"><ion-icon name="logo-whatsapp"></ion-icon> Send on WhatsApp</button>
+          <div class="form-note">Opens WhatsApp with your details filled in — just press send.</div>
+        </div>
+      </form>
+    </section>
   </main>
 
   <!-- FOOTER -->
@@ -543,14 +686,30 @@
       <a href="https://x.com/DigitalDravida" target="_blank" aria-label="Twitter">
         <ion-icon name="logo-twitter" style="color:#1DA1F2;"></ion-icon>
       </a>
+      <a href="https://wa.me/919492029966" target="_blank" aria-label="WhatsApp">
+        <ion-icon name="logo-whatsapp" style="color:#25D366;"></ion-icon>
+      </a>
     </div>
-    <p>© 2025 Digital Dravida. All Rights Reserved.</p>
+    <p>📞 <a href="tel:+919492029966" style="color:var(--text-body);text-decoration:none;">+91 94920 29966</a> &nbsp;·&nbsp; Kuppam, Andhra Pradesh</p>
+    <p>© <span id="year">2026</span> Digital Dravida. All Rights Reserved.</p>
   </footer>
 
   <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
   <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 
+  <a class="wa-float" href="https://wa.me/919492029966?text=Hi%20Digital%20Dravida%2C%20I%27d%20like%20to%20know%20about%20your%20services." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><ion-icon name="logo-whatsapp"></ion-icon></a>
+
   <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('enquiry-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var f = e.target, v = function (n) { return (f.elements[n].value || '').trim(); };
+      var lines = ['Hi Digital Dravida, new enquiry from the website:', 'Name: ' + v('name'), 'Phone: ' + v('phone')];
+      if (v('service')) lines.push('Service: ' + v('service'));
+      if (v('goal')) lines.push('Goal: ' + v('goal'));
+      window.open('https://wa.me/919492029966?text=' + encodeURIComponent(lines.join('\n')), '_blank');
+    });
+
     function toggleAccordion(btn) {
       const body = btn.nextElementSibling;
       const item = btn.closest('.accordion-item');
