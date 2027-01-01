@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Dravida — Stories. People. The Soul of South. | Hyperlocal Media &amp; Ad Agency, Kuppam</title>
+  <meta name="description" content="Digital Dravida is a hyperlocal digital media, creative advertising and community platform from Kuppam, serving Andhra Pradesh, Karnataka and Tamil Nadu. Reels, social media, podcasts and jobs. Call or WhatsApp 94920 29966." />
+  <meta name="theme-color" content="#0D1117" />
+  <link rel="canonical" href="https://digitaldravida.com/" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Digital Dravida" />
+  <meta property="og:title" content="Digital Dravida — Stories. People. The Soul of South." />
+  <meta property="og:description" content="Hyperlocal media, reels, social media branding and ad campaigns from Kuppam. Call or WhatsApp 94920 29966." />
+  <meta property="og:url" content="https://digitaldravida.com/" />
+  <meta property="og:image" content="https://digitaldravida.com/assets/og-logo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"LocalBusiness","name":"Digital Dravida","url":"https://digitaldravida.com/","telephone":"+91-94920-29966","image":"https://digitaldravida.com/assets/logo-seal.png","logo":"https://digitaldravida.com/assets/logo-seal.png","founder":{"@type":"Person","name":"Mohith Tata"},"address":{"@type":"PostalAddress","addressLocality":"Kuppam","addressRegion":"Andhra Pradesh","addressCountry":"IN"},"areaServed":["Andhra Pradesh","Karnataka","Tamil Nadu"],"sameAs":["https://www.youtube.com/@DigitalDravida","https://www.instagram.com/digitaldravida","https://www.facebook.com/vibrantdravida","https://x.com/DigitalDravida"]}
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg-base:      #0D1117;
+      --bg-card:      #162032;
+      --bg-soft:      #111A28;
+      --bg-hover:     #1C2A3E;
+      --teal:         #2DD4BF;
+      --teal-dim:     #1DA898;
+      --cyan:         #0EA5E9;
+      --cyan-dim:     #0284C7;
+      --border:       #1E2D42;
+      --border-hover: #2A3F58;
+      --text-main:    #E2EEF8;
+      --text-body:    #94A3B8;
+      --text-muted:   #4E6A85;
+      --shadow:       0 4px 24px rgba(0,0,0,0.4);
+      --glow-teal:    0 0 20px rgba(45,212,191,0.12);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg-base);
+      color: var(--text-body);
+      line-height: 1.75;
+      overflow-x: hidden;
+    }
+
+    /* ── HEADER ─────────────────────────────────────── */
+    .site-header {
+      background: #0A0F18;
+      border-bottom: 1px solid var(--border);
+      padding: 20px 32px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 1px 0 var(--border), 0 4px 24px rgba(0,0,0,0.5);
+    }
+    .header-content {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo {
+      height: 96px;
+      width: 96px;
+      border-radius: 50%;
+      object-fit: contain;
+      background: #fff;
+      border: 2px solid var(--teal);
+      box-shadow: 0 0 0 4px rgba(45,212,191,0.1);
+    }
+    .site-title {
+      font-family: 'Yatra One', cursive;
+      font-size: clamp(1.7rem, 5vw, 2.8rem);
+      color: var(--teal);
+      letter-spacing: 3px;
+      text-align: center;
+      line-height: 1.2;
+    }
+
+    /* ── TAGLINE STRIP ───────────────────────────────── */
+    .tagline-strip {
+      background: #0A1520;
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+      padding: 10px 20px;
+      font-family: 'Yatra One', cursive;
+      font-size: clamp(0.88rem, 2vw, 1.1rem);
+      color: var(--cyan);
+      letter-spacing: 3px;
+    }
+
+    /* ── MAIN ────────────────────────────────────────── */
+    .main-content {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+
+    /* ── ACCORDION ───────────────────────────────────── */
+    .accordion {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .accordion-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: border-color 0.25s, box-shadow 0.25s;
+    }
+    .accordion-item:hover {
+      border-color: var(--border-hover);
+      box-shadow: var(--glow-teal);
+    }
+    .accordion-item.is-open {
+      border-color: rgba(45,212,191,0.3);
+      box-shadow: var(--glow-teal);
+    }
+
+    .accordion-header {
+      display: flex;
+      align-items: center;
+      padding: 20px 24px;
+      cursor: pointer;
+      user-select: none;
+      background: transparent;
+      border: none;
+      width: 100%;
+      text-align: left;
+      gap: 14px;
+      transition: background 0.2s;
+    }
+    .accordion-header:hover { background: rgba(45,212,191,0.04); }
+    .accordion-header.open  { background: rgba(45,212,191,0.06); border-bottom: 1px solid var(--border); }
+
+    .acc-icon { font-size: 1.35rem; flex-shrink: 0; }
+
+    .acc-title {
+      font-family: 'Yatra One', cursive;
+      font-size: clamp(1rem, 2.4vw, 1.25rem);
+      color: var(--text-main);
+      letter-spacing: 0.4px;
+      flex: 1;
+    }
+
+    .acc-chevron {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 1px solid var(--border-hover);
+      background: var(--bg-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.35s cubic-bezier(.4,0,.2,1), border-color 0.2s, background 0.2s;
+    }
+    .accordion-header.open .acc-chevron {
+      transform: rotate(180deg);
+      border-color: var(--teal);
+      background: rgba(45,212,191,0.12);
+    }
+
+    .accordion-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.45s cubic-bezier(.4,0,.2,1);
+      padding: 0 24px;
+    }
+    .accordion-body.open {
+      max-height: 2400px;
+      padding: 22px 24px 28px;
+    }
+
+    .accordion-body p {
+      font-size: 0.95rem;
+      color: var(--text-body);
+      margin-bottom: 14px;
+    }
+    .accordion-body p:last-child { margin-bottom: 0; }
+    .accordion-body strong { color: var(--teal); font-weight: 600; }
+
+    /* ── DIVIDER ─────────────────────────────────────── */
+    .section-divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 20px 0 14px;
+    }
+    .section-divider::before,
+    .section-divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+    .section-divider span {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--teal-dim);
+      white-space: nowrap;
+    }
+
+    /* ── FEATURE TAGS ────────────────────────────────── */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .feature-tag {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-left: 2px solid var(--teal);
+      border-radius: 8px;
+      padding: 9px 13px;
+      font-size: 0.85rem;
+      color: var(--text-body);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .feature-tag:hover {
+      background: var(--bg-hover);
+      border-left-color: var(--cyan);
+      color: var(--text-main);
+    }
+    .feature-tag::before {
+      content: '';
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--teal);
+      flex-shrink: 0;
+    }
+
+    /* ── WHY CARDS ────────────────────────────────────── */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .why-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 15px;
+      font-size: 0.9rem;
+      color: var(--text-body);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .why-card:hover {
+      border-color: var(--border-hover);
+      background: var(--bg-hover);
+      color: var(--text-main);
+    }
+    .why-card .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--teal);
+      margin-top: 7px;
+      flex-shrink: 0;
+    }
+
+    /* ── VISION LIST ─────────────────────────────────── */
+    .vision-list {
+      list-style: none;
+      margin-top: 10px;
+      display: flex;
+      flex-direction: column;
+    }
+    .vision-list li {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.94rem;
+      color: var(--text-body);
+      transition: color 0.2s;
+    }
+    .vision-list li:last-child { border-bottom: none; }
+    .vision-list li:hover { color: var(--text-main); }
+    .vision-list li::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--teal);
+      flex-shrink: 0;
+    }
+
+    /* ── HIGHLIGHT BOX ───────────────────────────────── */
+    .highlight-box {
+      background: rgba(45,212,191,0.05);
+      border: 1px solid rgba(45,212,191,0.2);
+      border-left: 3px solid var(--teal);
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-top: 20px;
+      font-size: 0.92rem;
+      color: var(--text-body);
+      font-style: italic;
+      line-height: 1.65;
+    }
+    .highlight-box strong { font-style: normal; }
+
+    /* ── MISSION BOX ─────────────────────────────────── */
+    .mission-box {
+      background: linear-gradient(135deg, #0D1E2E, #0A1520);
+      border: 1px solid rgba(45,212,191,0.2);
+      border-radius: 14px;
+      padding: 30px 28px;
+      margin-top: 8px;
+      text-align: center;
+      font-size: 1rem;
+      color: var(--text-body);
+      line-height: 1.9;
+    }
+    .mission-box strong { color: var(--teal); }
+
+    /* ── FOOTER ──────────────────────────────────────── */
+    footer {
+      background: #0A0F18;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      text-align: center;
+      padding: 38px 20px 28px;
+    }
+    footer p { margin-bottom: 10px; font-size: 0.88rem; }
+    footer strong { color: var(--teal); font-family: 'Yatra One', cursive; letter-spacing: 1px; }
+
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      margin: 14px 0 20px;
+    }
+    .social-icons a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      font-size: 1.35rem;
+      transition: border-color 0.2s, background 0.2s, transform 0.2s;
+    }
+    .social-icons a:hover {
+      border-color: var(--teal);
+      background: rgba(45,212,191,0.1);
+      transform: translateY(-3px);
+    }
+
+    /* ── SECTION CARDS (Founder / Contact) ───────────── */
+    .block-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 26px;
+      margin-top: 28px;
+    }
+    .block-title {
+      font-family: 'Yatra One', cursive;
+      font-size: clamp(1.2rem, 3vw, 1.5rem);
+      color: var(--text-main);
+      margin-bottom: 18px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .founder-wrap { display: grid; grid-template-columns: 170px 1fr; gap: 22px; align-items: start; }
+    .founder-photo {
+      width: 170px; height: 200px; object-fit: cover; object-position: center 30%;
+      border-radius: 12px; border: 2px solid var(--teal);
+      box-shadow: 0 0 0 4px rgba(45,212,191,0.1);
+      display: block;
+    }
+    .founder-name { font-family: 'Yatra One', cursive; font-size: 1.4rem; color: var(--teal); line-height: 1.2; }
+    .founder-role { font-size: 0.75rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--cyan); margin: 4px 0 12px; }
+
+    .contact-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 22px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 11px 20px; border-radius: 999px; font-size: 0.92rem; font-weight: 500;
+      text-decoration: none; border: 1px solid var(--border-hover); color: var(--text-main);
+      background: var(--bg-soft); transition: border-color .2s, transform .2s; cursor: pointer;
+      font-family: 'Poppins', sans-serif;
+    }
+    .btn:hover { border-color: var(--teal); transform: translateY(-2px); }
+    .btn-wa { background: #25D366; color: #0b2e17; border-color: #25D366; }
+    .contact-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .contact-form .full { grid-column: span 2; }
+    .contact-form label { display: block; font-size: 0.75rem; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 5px; }
+    .contact-form input, .contact-form select, .contact-form textarea {
+      width: 100%; background: var(--bg-soft); border: 1px solid var(--border); color: var(--text-main);
+      padding: 11px 13px; border-radius: 8px; font-family: 'Poppins', sans-serif; font-size: 0.9rem; outline: none;
+    }
+    .contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { border-color: var(--teal); }
+    .contact-form textarea { min-height: 90px; resize: vertical; }
+    .contact-form button { width: 100%; justify-content: center; padding: 13px; font-size: 0.95rem; }
+    .form-note { font-size: 0.78rem; color: var(--text-muted); text-align: center; margin-top: 6px; }
+
+    .wa-float {
+      position: fixed; right: 18px; bottom: 18px; z-index: 200;
+      width: 54px; height: 54px; border-radius: 50%;
+      background: #25D366; display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.45); transition: transform .2s;
+    }
+    .wa-float:hover { transform: scale(1.06); }
+    .wa-float ion-icon { font-size: 30px; color: #fff; }
+
+    /* ── PODCAST FEATURE ─────────────────────────────── */
+    .podcast-feature {
+      background: linear-gradient(135deg, #0D1E2E, #0A1520);
+      border: 1px solid rgba(45,212,191,0.25);
+      border-radius: 16px;
+      padding: 26px 24px;
+      margin-bottom: 28px;
+      box-shadow: var(--glow-teal);
+    }
+    .podcast-eyebrow { font-size: 0.72rem; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: var(--cyan); }
+    .podcast-title { font-family: 'Yatra One', cursive; font-size: clamp(1.5rem, 4vw, 2rem); color: var(--teal); line-height: 1.25; margin: 4px 0 8px; }
+    .podcast-desc { font-size: 0.95rem; margin-bottom: 18px; }
+    .podcast-desc strong { color: var(--text-main); font-weight: 600; }
+    .video-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-hover); background: #000; }
+    .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .podcast-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+    .btn-yt { background: #FF0000; color: #fff; border-color: #FF0000; }
+    .pod-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 0 0 18px; }
+    .pod-stats div { background: var(--bg-soft); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; text-align: center; }
+    .pod-stats b { display: block; font-size: 1.25rem; color: var(--text-main); line-height: 1.2; }
+    .pod-stats span { font-size: 0.72rem; color: var(--text-muted); letter-spacing: 0.5px; }
+    .ep-heading { margin: 24px 0 12px; }
+    .ep-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .ep-card { display: block; background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; text-decoration: none; transition: border-color .2s, transform .2s, box-shadow .2s; }
+    .ep-card:hover { border-color: var(--teal); transform: translateY(-3px); box-shadow: var(--glow-teal); }
+    .ep-thumb { position: relative; aspect-ratio: 16 / 9; background: #000; overflow: hidden; }
+    .ep-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s; color: transparent; }
+    .ep-card:hover .ep-thumb img { transform: scale(1.04); }
+    .ep-dur { position: absolute; right: 8px; bottom: 8px; background: rgba(0,0,0,0.8); color: #fff; font-size: 0.72rem; padding: 2px 7px; border-radius: 4px; }
+    .ep-badge { position: absolute; left: 8px; top: 8px; background: var(--teal); color: #04201c; font-size: 0.68rem; font-weight: 600; padding: 3px 8px; border-radius: 999px; }
+    .ep-play { position: absolute; inset: 0; margin: auto; width: 44px; height: 44px; border-radius: 50%; background: rgba(255,0,0,0.9); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 0.9rem; opacity: 0; transition: opacity .2s; }
+    .ep-card:hover .ep-play { opacity: 1; }
+    .ep-info { padding: 12px 14px 14px; }
+    .ep-guest { font-weight: 600; color: var(--text-main); font-size: 0.95rem; line-height: 1.35; }
+    .ep-topic { font-size: 0.82rem; color: var(--text-body); line-height: 1.5; margin-top: 3px; }
+    .ep-date { font-size: 0.72rem; color: var(--text-muted); margin-top: 6px; letter-spacing: 0.5px; }
+
+    /* ── RESPONSIVE ──────────────────────────────────── */
+    @media (max-width: 860px) { .ep-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) {
+      .site-header { padding: 16px 16px; }
+      .logo { height: 76px; width: 76px; }
+      .tagline-strip { letter-spacing: 1.5px; }
+      .accordion-header { padding: 16px 16px; }
+      .accordion-body.open { padding: 16px 16px 22px; }
+      .feature-grid { grid-template-columns: 1fr 1fr; }
+      .why-grid { grid-template-columns: 1fr; }
+      .main-content { padding: 28px 14px 56px; }
+      .founder-wrap { grid-template-columns: 1fr; }
+      .founder-photo { width: 100%; max-width: 240px; height: 260px; }
+      .contact-form { grid-template-columns: 1fr; }
+      .contact-form .full { grid-column: span 1; }
+      .block-card { padding: 22px 16px; }
+      .podcast-feature { padding: 20px 14px; }
+      .podcast-actions .btn { flex: 1; justify-content: center; }
+      .pod-stats { grid-template-columns: repeat(2, 1fr); }
+      .ep-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-content">
+      <img src="assets/logo-seal.png" alt="Digital Dravida logo — Stories. People. The Soul of South." class="logo" />
+      <h1 class="site-title">Digital Dravida</h1>
+    </div>
+  </header>
+
+  <!-- TAGLINE -->
+  <div class="tagline-strip">✦ &nbsp; Stories. People. The Soul of South. &nbsp; ✦</div>
+
+  <!-- ACCORDIONS -->
+  <main class="main-content">
+
+    <!-- TALK WITH TATA — FEATURED PODCAST -->
+    <section class="podcast-feature" id="podcast">
+      <div class="podcast-eyebrow">🎙️ Featured Podcast</div>
+      <h2 class="podcast-title">Talk with Tata</h2>
+      <p class="podcast-desc">Conversations with inspiring personalities from diverse fields, hosted by <strong>Mohith Tata</strong> — politics, health, business, culture and the people of Kuppam.</p>
+      <div class="pod-stats">
+        <div><b>9</b><span>Full Episodes</span></div>
+        <div><b>78K+</b><span>Channel Views</span></div>
+        <div><b>620+</b><span>Subscribers</span></div>
+        <div><b>72</b><span>Videos</span></div>
+      </div>
+      <div class="video-frame">
+        <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLynSQA2FUYLREl27DSI6Dv7UeZTU-BrVC" title="Talk with Tata — podcast episodes" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <div class="section-divider ep-heading"><span>All Episodes</span></div>
+      <div class="ep-grid">
+        <a class="ep-card" href="https://www.youtube.com/watch?v=uvfLXGS65Hw&amp;list=PLynSQA2FUYLREl27DSI6Dv7UeZTU-BrVC" target="_blank" rel="noopener">
+          <div class="ep-thumb"><img src="https://i.ytimg.com/vi/uvfLXGS65Hw/hqdefault.jpg" alt="Talk with Tata ft. Dr. Suresh Muniratnam" loading="lazy" /><span class="ep-dur">1:08:49</span><span class="ep-play">▶</span></div>
+          <div class="ep-info"><div class="ep-guest">Dr. Suresh Muniratnam</div><div class="ep-topic">Doctor's Special: diabetes, health awareness &amp; facts</div><div class="ep-date">Dec 2026</div></div>
+        </a>
+        <a class="ep-card" href="https://www.youtube.com/watch?v=zpTP35NGhPA&amp;list=PLynSQA2FUYLREl27DSI6Dv7UeZTU-BrVC" target="_blank" rel="noopener">
+          <div class="ep-thumb"><img src="https://i.ytimg.com/vi/zpTP35NGhPA/hqdefault.jpg" alt="Talk with Tata ft. Raj Kumar" loading="lazy" /><span class="ep-dur">59:59</span><span class="ep-play">▶</span></div>
+          <div class="ep-info"><div class="ep-guest">Raj Kumar</div><div class="ep-topic">TDP – Kuppam</div><div class="ep-date">Oct 2026</div></div>
+        </a>
+        <a class="ep-card" href="https://www.youtube.com/watch?v=eAJaLf7ReAE&amp;list=PLynSQA2FUYLREl27DSI6Dv7UeZTU-BrVC" target="_blank" rel="noopener">
+          <div class="ep-thumb"><img src="https://i.ytimg.com/vi/eAJaLf7ReAE/hqdefault.jpg" alt="Talk with Tata ft. Ajit Anand" loading="lazy" /><span class="ep-dur">50:59</span><span class="ep-play">▶</span></div>
+          <div class="ep-info"><div class="ep-guest">Ajit Anand</div><div class="ep-topic">Business journey, Kuppam &amp; entrepreneurial insights</div><div class="ep-date">Oct 2026</div></div>
+        </a>
+        <a class="ep-card" href="https://www.youtube.com/watch?v=1gQAnhWSJ2k&amp;list=PLynSQA2FUYLREl27DSI6Dv7UeZTU-BrVC" target="_blank" rel="noopener">
+          <div class="ep-thumb"><img src="https://i.ytimg.com/vi/1gQAnhWSJ2k/hqdefault.jpg" alt="Talk with Tata ft. Shri Shanmugam Chettiar" loading="lazy" /><span class="ep-badge">Most watched</span><span class="ep-dur">33:11</span><span class="ep-play">▶</span></div>
+          <div class="ep-info"><div class="ep-guest">Shri Shanmugam Chettiar</div><div class="ep-topic">Gangamma Jathara rituals, traditions &amp; history</div><div class="ep-date">May 2026</div></div>
+        </a>
+        <a class="ep-card" href="https://www.youtube.com/watch?v=I0HI4lN1E5k&amp;list=PLynSQA2FUYLREl27DSI6Dv7UeZTU-BrVC" target="_blank" rel="noopener">
+          <div class="ep-thumb"><img src="https://i.ytimg.com/vi/I0HI4lN1E5k/hqdefault.jpg" alt="Talk with Tata ft. BMK Ravichandra Babu" loading="lazy" /><span class="ep-dur">17:06</span><span class="ep-play">▶</span></div>
+          <div class="ep-info"><div class="ep-guest">BMK Ravichandra Babu</div><div class="ep-topic">Chairman, Sri Prasanna Tirupati Gangamma Temple, Kuppam</div><div class="ep-date">May 2026</div></div>
+        </a>
+        <a class="ep-card" href="https://www.youtube.com/watch?v=OKl9EfBCXBc&amp;list=PLynSQA2FUYLREl27DSI6Dv7UeZTU-BrVC" target="_blank" rel="noopener">
+          <div class="ep-thumb"><img src="https://i.ytimg.com/vi/OKl9EfBCXBc/hqdefault.jpg" alt="Talk with Tata ft. Kancharla Srikanth" loading="lazy" /><span class="ep-dur">1:14:21</span><span class="ep-play">▶</span></div>
+          <div class="ep-info"><div class="ep-guest">Kancharla Srikanth</div><div class="ep-topic">MLC, Govt Whip &amp; KADA Political Chairman</div><div class="ep-date">May 2026</div></div>
+        </a>
+        <a class="ep-card" href="https://www.youtube.com/watch?v=rRgXg3nNpxs&amp;list=PLynSQA2FUYLREl27DSI6Dv7UeZTU-BrVC" target="_blank" rel="noopener">
+          <div class="ep-thumb"><img src="https://i.ytimg.com/vi/rRgXg3nNpxs/hqdefault.jpg" alt="Talk with Tata ft. Dr. Sunil Raj" loading="lazy" /><span class="ep-dur">46:19</span><span class="ep-play">▶</span></div>
+          <div class="ep-info"><div class="ep-guest">Dr. Sunil Raj</div><div class="ep-topic">BCN Group's 25-year journey – entrepreneur, BCN Cinemas</div><div class="ep-date">Apr 2026</div></div>
+        </a>
+        <a class="ep-card" href="https://www.youtube.com/watch?v=RDrpBi7zbt4&amp;list=PLynSQA2FUYLREl27DSI6Dv7UeZTU-BrVC" target="_blank" rel="noopener">
+          <div class="ep-thumb"><img src="https://i.ytimg.com/vi/RDrpBi7zbt4/hqdefault.jpg" alt="Talk with Tata ft. Siva" loading="lazy" /><span class="ep-dur">38:20</span><span class="ep-play">▶</span></div>
+          <div class="ep-info"><div class="ep-guest">Siva</div><div class="ep-topic">Long rides, bike risks &amp; a social media journey</div><div class="ep-date">Feb 2026</div></div>
+        </a>
+        <a class="ep-card" href="https://www.youtube.com/watch?v=fqBk3ePchsQ&amp;list=PLynSQA2FUYLREl27DSI6Dv7UeZTU-BrVC" target="_blank" rel="noopener">
+          <div class="ep-thumb"><img src="https://i.ytimg.com/vi/fqBk3ePchsQ/hqdefault.jpg" alt="Talk with Tata ft. P.S. Muniratnam" loading="lazy" /><span class="ep-badge">First episode</span><span class="ep-dur">1:53:40</span><span class="ep-play">▶</span></div>
+          <div class="ep-info"><div class="ep-guest">P.S. Muniratnam</div><div class="ep-topic">Why Kuppam became a political turning point</div><div class="ep-date">Jan 2026</div></div>
+        </a>
+      </div>
+      <div class="podcast-actions">
+        <a class="btn btn-yt" href="https://www.youtube.com/playlist?list=PLynSQA2FUYLREl27DSI6Dv7UeZTU-BrVC" target="_blank" rel="noopener"><ion-icon name="logo-youtube"></ion-icon> All Episodes</a>
+        <a class="btn" href="https://www.youtube.com/@DigitalDravida?sub_confirmation=1" target="_blank" rel="noopener"><ion-icon name="notifications"></ion-icon> Subscribe</a>
+      </div>
+    </section>
+
+    <div class="accordion">
+
+      <!-- 1. About Us -->
+      <div class="accordion-item">
+        <button class="accordion-header" onclick="toggleAccordion(this)" aria-expanded="false">
+          <span class="acc-icon">🌿</span>
+          <span class="acc-title">About Us</span>
+          <span class="acc-chevron">
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none">
+              <path d="M2 5l5 5 5-5" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </button>
+        <div class="accordion-body">
+          <p>Digital Dravida is a hyperlocal digital media, creative advertising, and community-driven platform originating from <strong>Kuppam</strong>, built with a vision to amplify the voices, stories, businesses, and opportunities of South India.</p>
+          <p>Rooted in regional culture and powered by modern digital storytelling, Digital Dravida connects people across <strong>Andhra Pradesh, Karnataka, and Tamil Nadu</strong> — starting from the grassroots.</p>
+          <div class="section-divider"><span>We Specialize In</span></div>
+          <div class="feature-grid">
+            <div class="feature-tag">Podcasts &amp; Interviews</div>
+            <div class="feature-tag">Hyperlocal News</div>
+            <div class="feature-tag">Business Promo Reels</div>
+            <div class="feature-tag">Social Media Branding</div>
+            <div class="feature-tag">Digital Ad Campaigns</div>
+            <div class="feature-tag">Job Updates &amp; Hiring</div>
+            <div class="feature-tag">AI-Driven Media</div>
+            <div class="feature-tag">Creative Production</div>
+            <div class="feature-tag">Cultural &amp; Lifestyle Coverage</div>
+          </div>
+          <div class="highlight-box">
+            🎙️ Through our flagship podcast series <strong>"Talk with Tata"</strong>, Digital Dravida has built a growing reputation for authentic conversations, local storytelling, and impactful digital reach.
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. What We Do -->
+      <div class="accordion-item">
+        <button class="accordion-header" onclick="toggleAccordion(this)" aria-expanded="false">
+          <span class="acc-icon">📡</span>
+          <span class="acc-title">What We Do</span>
+          <span class="acc-chevron">
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none">
+              <path d="M2 5l5 5 5-5" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </button>
+        <div class="accordion-body">
+          <div class="section-divider"><span>Hyperlocal Media Platform</span></div>
+          <p>We create regional-first digital content including podcasts, interviews, cultural stories, political discussions, education updates, tourism highlights, festival coverage, and community-driven storytelling.</p>
+          <div class="section-divider"><span>Digital Dravida Ad Agency</span></div>
+          <p>We help businesses, creators, institutions, and public figures grow digitally through:</p>
+          <div class="feature-grid">
+            <div class="feature-tag">Instagram &amp; Facebook Reels</div>
+            <div class="feature-tag">Promo Videos</div>
+            <div class="feature-tag">Social Media Management</div>
+            <div class="feature-tag">Festival Creatives</div>
+            <div class="feature-tag">Digital Branding</div>
+            <div class="feature-tag">Campaign Marketing</div>
+            <div class="feature-tag">AI Content Creation</div>
+          </div>
+          <div class="section-divider"><span>Jobs &amp; Consultancy</span></div>
+          <p>We connect local talent with local opportunities by providing:</p>
+          <div class="feature-grid">
+            <div class="feature-tag">Verified Job Updates</div>
+            <div class="feature-tag">Hiring Assistance</div>
+            <div class="feature-tag">Resume &amp; Profile Support</div>
+            <div class="feature-tag">Internship Opportunities</div>
+            <div class="feature-tag">Digital Career Guidance</div>
+          </div>
+          <p style="margin-top:18px; font-style:italic; color:var(--text-muted); font-size:0.9rem;">Our focus is simple: Create content that reaches people, builds visibility, and drives local engagement.</p>
+        </div>
+      </div>
+
+      <!-- 3. Our Vision -->
+      <div class="accordion-item">
+        <button class="accordion-header" onclick="toggleAccordion(this)" aria-expanded="false">
+          <span class="acc-icon">🌄</span>
+          <span class="acc-title">Our Vision</span>
+          <span class="acc-chevron">
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none">
+              <path d="M2 5l5 5 5-5" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </button>
+        <div class="accordion-body">
+          <p>To become the <strong>digital voice of the South</strong> by building a trusted regional ecosystem that supports:</p>
+          <ul class="vision-list">
+            <li>Local businesses through AI-driven media solutions</li>
+            <li>Creators &amp; entrepreneurs</li>
+            <li>Youth opportunities</li>
+            <li>Regional culture &amp; storytelling</li>
+            <li>Hyperlocal digital growth</li>
+            <li>Community empowerment</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 4. Why Digital Dravida -->
+      <div class="accordion-item">
+        <button class="accordion-header" onclick="toggleAccordion(this)" aria-expanded="false">
+          <span class="acc-icon">💡</span>
+          <span class="acc-title">Why Digital Dravida?</span>
+          <span class="acc-chevron">
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none">
+              <path d="M2 5l5 5 5-5" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </button>
+        <div class="accordion-body">
+          <div class="why-grid">
+            <div class="why-card"><span class="dot"></span><span>Hyperlocal understanding with regional vision</span></div>
+            <div class="why-card"><span class="dot"></span><span>Strong social media reach &amp; engagement</span></div>
+            <div class="why-card"><span class="dot"></span><span>Youth-driven creative ecosystem</span></div>
+            <div class="why-card"><span class="dot"></span><span>Community-first storytelling</span></div>
+            <div class="why-card"><span class="dot"></span><span>Affordable digital branding solutions</span></div>
+            <div class="why-card"><span class="dot"></span><span>AI-assisted media &amp; creative workflows</span></div>
+            <div class="why-card"><span class="dot"></span><span>Multi-service digital support under one platform</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Our Mission -->
+      <div class="accordion-item">
+        <button class="accordion-header" onclick="toggleAccordion(this)" aria-expanded="false">
+          <span class="acc-icon">🚀</span>
+          <span class="acc-title">Our Mission</span>
+          <span class="acc-chevron">
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none">
+              <path d="M2 5l5 5 5-5" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </button>
+        <div class="accordion-body">
+          <div class="mission-box">
+            To empower <strong>South Indian communities</strong> through digital media, AI-driven creative solutions,
+            hyperlocal storytelling, branding support, and meaningful local opportunities —<br><br>
+            and remain the <strong>digital voice of the South</strong>.
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. Meet the Founder -->
+      <div class="accordion-item" id="founder">
+        <button class="accordion-header" onclick="toggleAccordion(this)" aria-expanded="false">
+          <span class="acc-icon">👤</span>
+          <span class="acc-title">Meet the Founder</span>
+          <span class="acc-chevron">
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none">
+              <path d="M2 5l5 5 5-5" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </button>
+        <div class="accordion-body">
+          <div class="founder-wrap">
+            <img src="assets/Mohith%20Tata.png" alt="Mohith Tata, Founder of Digital Dravida" class="founder-photo" loading="lazy" onerror="this.style.display='none'" />
+            <div>
+              <div class="founder-name">Mohith Tata</div>
+              <div class="founder-role">Founder · Digital Dravida</div>
+              <p><strong>Mohith Tata</strong> is the founder of Digital Dravida, a hyperlocal digital media initiative that promotes local stories, culture, talent and opportunities across Kuppam and the <strong>Andhra Pradesh–Karnataka–Tamil Nadu</strong> tri-state region.</p>
+              <p>He was among the first to introduce social media initiatives in Kuppam in early 2012, and today works as an independent digital journalist, documenting regional stories, people, development and social initiatives.</p>
+            </div>
+          </div>
+          <div class="section-divider"><span>Profile</span></div>
+          <div class="feature-grid">
+            <div class="feature-tag">Lead IT Engineer, Innoterra</div>
+            <div class="feature-tag">10+ Years Experience</div>
+            <div class="feature-tag">Social Media in Kuppam since 2012</div>
+            <div class="feature-tag">Independent Digital Journalist</div>
+            <div class="feature-tag">Podcaster &amp; Host</div>
+            <div class="feature-tag">AI Generalist</div>
+          </div>
+          <div class="highlight-box">
+            🎙️ Mohith hosts <strong>"Talk with Tata"</strong>, a video podcast featuring conversations with inspiring personalities from diverse fields, and is passionate about digital innovation, storytelling and social initiatives.
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CONTACT -->
+    <section class="block-card" id="contact">
+      <h2 class="block-title">📞 Work With Us</h2>
+      <p style="margin-bottom:16px;">Business, institution, creator or public figure — tell us what you need and we'll get back to you.</p>
+      <div class="contact-actions">
+        <a class="btn" href="tel:+919492029966"><ion-icon name="call"></ion-icon> +91 94920 29966</a>
+        <a class="btn btn-wa" href="https://wa.me/919492029966?text=Hi%20Digital%20Dravida%2C%20I%27d%20like%20to%20know%20about%20your%20services." target="_blank" rel="noopener"><ion-icon name="logo-whatsapp"></ion-icon> WhatsApp Us</a>
+        <span class="btn" style="cursor:default;"><ion-icon name="location"></ion-icon> Kuppam, Andhra Pradesh</span>
+      </div>
+      <form class="contact-form" id="enquiry-form">
+        <div><label>Your Name</label><input name="name" required placeholder="Ravi Kumar" /></div>
+        <div><label>Phone Number</label><input name="phone" type="tel" required placeholder="+91 98765 43210" /></div>
+        <div class="full"><label>Service Needed</label>
+          <select name="service">
+            <option value="">Select a service...</option>
+            <option>Reels &amp; Promo Videos</option>
+            <option>Social Media Management</option>
+            <option>Digital Branding &amp; Ad Campaigns</option>
+            <option>Podcast / Interview Feature</option>
+            <option>Jobs &amp; Hiring Support</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="full"><label>Tell Us About Your Goal</label><textarea name="goal" placeholder="I want to promote my business in Kuppam..."></textarea></div>
+        <div class="full">
+          <button type="submit" class="btn btn-wa"><ion-icon name="logo-whatsapp"></ion-icon> Send on WhatsApp</button>
+          <div class="form-note">Opens WhatsApp with your details filled in — just press send.</div>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p><strong>Follow Us</strong></p>
+    <div class="social-icons">
+      <a href="https://www.youtube.com/@DigitalDravida" target="_blank" aria-label="YouTube">
+        <ion-icon name="logo-youtube" style="color:#FF0000;"></ion-icon>
+      </a>
+      <a href="https://www.facebook.com/vibrantdravida" target="_blank" aria-label="Facebook">
+        <ion-icon name="logo-facebook" style="color:#4267B2;"></ion-icon>
+      </a>
+      <a href="https://www.instagram.com/digitaldravida" target="_blank" aria-label="Instagram">
+        <ion-icon name="logo-instagram" style="color:#E1306C;"></ion-icon>
+      </a>
+      <a href="https://x.com/DigitalDravida" target="_blank" aria-label="Twitter">
+        <ion-icon name="logo-twitter" style="color:#1DA1F2;"></ion-icon>
+      </a>
+      <a href="https://wa.me/919492029966" target="_blank" aria-label="WhatsApp">
+        <ion-icon name="logo-whatsapp" style="color:#25D366;"></ion-icon>
+      </a>
+    </div>
+    <p>📞 <a href="tel:+919492029966" style="color:var(--text-body);text-decoration:none;">+91 94920 29966</a> &nbsp;·&nbsp; Kuppam, Andhra Pradesh</p>
+    <p>© <span id="year">2026</span> Digital Dravida. All Rights Reserved.</p>
+  </footer>
+
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+  <a class="wa-float" href="https://wa.me/919492029966?text=Hi%20Digital%20Dravida%2C%20I%27d%20like%20to%20know%20about%20your%20services." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><ion-icon name="logo-whatsapp"></ion-icon></a>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('enquiry-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var f = e.target, v = function (n) { return (f.elements[n].value || '').trim(); };
+      var lines = ['Hi Digital Dravida, new enquiry from the website:', 'Name: ' + v('name'), 'Phone: ' + v('phone')];
+      if (v('service')) lines.push('Service: ' + v('service'));
+      if (v('goal')) lines.push('Goal: ' + v('goal'));
+      window.open('https://wa.me/919492029966?text=' + encodeURIComponent(lines.join('\n')), '_blank');
+    });
+
+    function toggleAccordion(btn) {
+      const body = btn.nextElementSibling;
+      const item = btn.closest('.accordion-item');
+      const isOpen = btn.classList.contains('open');
+
+      document.querySelectorAll('.accordion-header.open').forEach(b => {
+        b.classList.remove('open');
+        b.setAttribute('aria-expanded', 'false');
+        b.nextElementSibling.classList.remove('open');
+        b.closest('.accordion-item').classList.remove('is-open');
+      });
+
+      if (!isOpen) {
+        btn.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+        body.classList.add('open');
+        item.classList.add('is-open');
+      }
+    }
+  </script>
+</body>
+</html>
